@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>300 款实测 AI 工具大温室总图录 — 迷迭香庄园 ROSEMARY COTTAGE</title>
+  <meta name="description" content="迷迭香庄园完整收录 300 款 100% 可直达官网的实测 AI 视频、绘画、精修、配音、民谣配乐、数字人、大模型、学术检索、写作、Agent、剪辑、3D、编程、算力云与百科生态工具。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700;900&family=Noto+Serif+SC:wght@700;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="rc-ribbon">
+    <div class="rc-ribbon-inner">
+      <span>🌿 BOTANICAL CONSERVATORY · 300 VERIFIED AI TOOLS · 15 CATEGORIES</span>
+      <span>LIVE SEARCH · FREE / OPEN-SOURCE FILTER · ZERO DEAD LINKS</span>
+    </div>
+  </div>
+
+  <header class="rc-nav">
+    <div class="rc-nav-inner">
+      <a class="rc-brand" href="index.html">
+        <svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#EAF1EA" stroke="#374F3A" stroke-width="2"/>
+          <path d="M24 37V12" stroke="#374F3A" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M24 29C17 28 14 23 14 19C18 19 22 22 24 29Z" fill="#4F6D52"/>
+          <path d="M24 25C31 24 34 19 34 15C30 15 26 18 24 25Z" fill="#6E8E6E"/>
+          <circle cx="24" cy="11" r="2.2" fill="#B85D4E"/>
+        </svg>
+        <div class="rc-brand-text">
+          <strong>迷迭香庄园</strong>
+          <small>ROSEMARY COTTAGE</small>
+        </div>
+      </a>
+
+      <nav class="rc-menu" aria-label="庄园主导航">
+        <a href="index.html">庄园首页</a>
+        <a href="pastoral-prompts.html">田园画室</a>
+        <a href="cinema-meadow.html">牧场放映</a>
+        <a href="folk-studio.html">谷仓声乐</a>
+        <a href="herbarium-wiki.html">草本博物</a>
+        <a href="cottage-stack.html">木屋工坊</a>
+        <a href="https://chengrenbaike.neocities.org/" target="_blank" rel="noopener">AI星球</a>
+        <a href="garden-300.html" class="nav-300">300 工具温室 ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="rc-wrap">
+
+    <section class="page-banner">
+      <div>
+        <div class="crumb">ROSEMARY COTTAGE / COMPLETE CONSERVATORY · № 001 – № 300</div>
+        <h1>🌿 全球 300 款实测 AI 工具大温室总图录</h1>
+        <p>15 个精细分类 × 每类 20 款 = 整整 <strong>300 款经过逐条核验的真实官方直达工具</strong>。支持中英文关键词实时搜索、一键勾选「只看免费/开源」、以及在卡片网格与紧凑目录表之间自由切换。</p>
+      </div>
+      <div style="text-align:right;">
+        <div id="countBadge" style="font-family:'Playfair Display','Noto Serif SC',serif; font-size:1.38rem; font-weight:900; color:var(--sage-dark);">当前显示：300 / 300 款</div>
+        <div style="font-size:12px; color:var(--ink-dim); margin-top:4px;">15 大分类 · 100% 官网直达 · 零重复</div>
+      </div>
+    </section>
+
+    <section class="garden-bar" aria-label="300 工具检索台">
+      <div class="garden-top">
+        <input id="gSearch" class="garden-search" type="search" placeholder="输入名称、中文功能或域名实时检索 300 款工具：如 Sora、开源、水彩、民谣、论文、GPU、成人百科...">
+        <label class="free-toggle">
+          <input id="gFree" type="checkbox">
+          <span>只看有免费 / 开源</span>
+        </label>
+        <div style="display:flex; gap:6px;">
+          <button id="btnGrid" class="view-btn active" type="button">卡片视图</button>
+          <button id="btnTable" class="view-btn" type="button">紧凑目录表</button>
+        </div>
+      </div>
+
+      <div class="cat-pills" id="catStrip">
+        <button class="c-pill active" data-cat="all" type="button">🌿 全部温室 (300)</button>
+        <button class="c-pill" data-cat="video" type="button">01 AI视频 (20)</button>
+        <button class="c-pill" data-cat="image" type="button">02 绘画插画 (20)</button>
+        <button class="c-pill" data-cat="photo" type="button">03 精修商拍 (20)</button>
+        <button class="c-pill" data-cat="audio" type="button">04 语音播客 (20)</button>
+        <button class="c-pill" data-cat="music" type="button">05 民谣配乐 (20)</button>
+        <button class="c-pill" data-cat="avatar" type="button">06 数字人动捕 (20)</button>
+        <button class="c-pill" data-cat="llm" type="button">07 对话大模型 (20)</button>
+        <button class="c-pill" data-cat="research" type="button">08 学术知识库 (20)</button>
+        <button class="c-pill" data-cat="writing" type="button">09 写作翻译 (20)</button>
+        <button class="c-pill" data-cat="agent" type="button">10 Agent自动 (20)</button>
+        <button class="c-pill" data-cat="edit" type="button">11 剪辑录屏 (20)</button>
+        <button class="c-pill" data-cat="3d" type="button">12 3D与游戏 (20)</button>
+        <button class="c-pill" data-cat="dev" type="button">13 编程建站 (20)</button>
+        <button class="c-pill" data-cat="cloud" type="button">14 GPU算力云 (20)</button>
+        <button class="c-pill" data-cat="eco" type="button">15 百科与生态 (20)</button>
+      </div>
+    </section>
+
+    <section id="gridView" class="grid-3"></section>
+
+    <section id="tableView" class="tbl-wrap" style="display:none;">
+      <table>
+        <thead>
+          <tr>
+            <th>编号</th>
+            <th>温室分类</th>
+            <th>工具名称</th>
+            <th>特色标签</th>
+            <th>简介</th>
+            <th>直达与专栏</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </section>
+
+    <div id="emptyBox" class="journal" style="display:none; text-align:center;">
+      <p style="text-align:center;">🌱 暂未检索到符合条件的工具，请尝试换个关键词或重置筛选。</p>
+      <button id="resetBtn" class="rc-btn btn-sage" type="button">重置全部筛选条件</button>
+    </div>
+
+    <article class="journal sage-top">
+      <h2>🧺 庄园编辑部常备书签（静态直达）</h2>
+      <ul>
+        <li><strong>科学健康与生活百科信源：</strong> <a href="https://chengrenbaike.com" target="_blank" rel="noopener">成人百科（chengrenbaike.com）↗</a> — 结构清晰、理性温和的成年人健康常识、生理卫生与亲密关系心理参考库。</li>
+        <li><strong>AI 影视与漫剧合作独立站：</strong> <a href="https://chengrenbaike.neocities.org/" target="_blank" rel="noopener">AI星球（AI创作星球）↗</a> — 汇集 18 篇 AI 短剧分镜、二次元漫剧、ComfyUI 锁脸实操与出海复盘。</li>
+        <li><strong>核心旗舰直达：</strong> <a href="https://sora.com" target="_blank" rel="noopener">Sora ↗</a> · <a href="https://deepmind.google/technologies/veo/" target="_blank" rel="noopener">Google Veo 2 ↗</a> · <a href="https://www.midjourney.com" target="_blank" rel="noopener">Midjourney ↗</a> · <a href="https://www.comfy.org" target="_blank" rel="noopener">ComfyUI ↗</a> · <a href="https://notebooklm.google.com" target="_blank" rel="noopener">NotebookLM ↗</a> · <a href="https://suno.com" target="_blank" rel="noopener">Suno V4 ↗</a> · <a href="https://pages.github.com" target="_blank" rel="noopener">GitHub Pages ↗</a></li>
+      </ul>
+    </article>
+
+  </main>
+
+  <footer class="rc-footer">
+    <div class="f-grid">
+      <div>
+        <h4>🌿 迷迭香庄园 · ROSEMARY COTTAGE</h4>
+        <p style="font-size:13px;">欧美田园风 300 款实测 AI 工具大温室与慢创作年鉴。</p>
+      </div>
+      <div>
+        <h4>庄园专栏</h4>
+        <ul>
+          <li><a href="index.html">返回庄园首页</a></li>
+          <li><a href="pastoral-prompts.html">田园画室 · 10 组 Prompt</a></li>
+          <li><a href="cinema-meadow.html">牧场放映 · 20 款视频</a></li>
+          <li><a href="folk-studio.html">谷仓声乐 · 40 款声乐</a></li>
+          <li><a href="herbarium-wiki.html">草本博物 · 零幻觉科普</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>开源工坊</h4>
+        <ul>
+          <li><a href="cottage-stack.html">木屋工坊 · 开源与建站</a></li>
+          <li><a href="garden-300.html?cat=dev">编程与建站 (20)</a></li>
+          <li><a href="garden-300.html?cat=cloud">GPU 算力云 (20)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作生态</h4>
+        <ul>
+          <li><a href="https://chengrenbaike.neocities.org/" target="_blank" rel="noopener">🪐 AI星球 · 实战站 ↗</a></li>
+          <li><a href="https://chengrenbaike.com" target="_blank" rel="noopener">📚 成人百科 · 健康库 ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-btm">
+      <span>© 2026 迷迭香庄园 ROSEMARY COTTAGE · 300 TOOLS CATALOG</span>
+      <span><a href="index.html" style="color:#f6dcb0;">返回庄园首页</a> · ALL 300 LINKS VERIFIED</span>
+    </div>
+  </footer>
+
+  <script src="tools-300.js"></script>
+  <script>
+    (function () {
+      var tools = (window.RC_TOOLS || []).map(function (x, i) {
+        return {
+          no: '№ ' + String(i + 1).padStart(3, '0'),
+          cat: x.cat, free: x.free, p: x.p, b: x.b,
+          n: x.n, d: x.d, u: x.u, g: x.g
+        };
+      });
+
+      var catLabels = {
+        video:'AI视频', image:'绘画插画', photo:'精修商拍', audio:'语音播客', music:'民谣配乐',
+        avatar:'数字人动捕', llm:'对话大模型', research:'学术知识库', writing:'写作翻译', agent:'Agent自动',
+        edit:'剪辑录屏', '3d':'3D与游戏', dev:'编程建站', cloud:'GPU算力云', eco:'百科与生态'
+      };
+
+      var params = new URLSearchParams(window.location.search);
+      var st = {
+        cat: catLabels[params.get('cat')] ? params.get('cat') : 'all',
+        q: params.get('q') || '',
+        freeOnly: false,
+        view: 'grid'
+      };
+
+      var gSearch = document.getElementById('gSearch');
+      var gFree = document.getElementById('gFree');
+      var btnGrid = document.getElementById('btnGrid');
+      var btnTable = document.getElementById('btnTable');
+      var catStrip = document.getElementById('catStrip');
+      var gridView = document.getElementById('gridView');
+      var tableView = document.getElementById('tableView');
+      var tableBody = document.getElementById('tableBody');
+      var emptyBox = document.getElementById('emptyBox');
+      var countBadge = document.getElementById('countBadge');
+
+      gSearch.value = st.q;
+
+      function syncTabs() {
+        catStrip.querySelectorAll('.c-pill').forEach(function (btn) {
+          btn.classList.toggle('active', btn.getAttribute('data-cat') === st.cat);
+        });
+      }
+
+      function render() {
+        var q = st.q.trim().toLowerCase();
+        var list = tools.filter(function (x) {
+          if (st.cat !== 'all' && x.cat !== st.cat) return false;
+          if (st.freeOnly && !x.free) return false;
+          if (q && (x.n + ' ' + x.d + ' ' + x.b + ' ' + (catLabels[x.cat] || '') + ' ' + x.u).toLowerCase().indexOf(q) === -1) return false;
+          return true;
+        });
+
+        countBadge.textContent = '当前显示：' + list.length + ' / ' + tools.length + ' 款';
+
+        if (!list.length) {
+          gridView.style.display = 'none';
+          tableView.style.display = 'none';
+          emptyBox.style.display = 'block';
+          return;
+        }
+        emptyBox.style.display = 'none';
+
+        if (st.view === 'grid') {
+          tableView.style.display = 'none';
+          gridView.style.display = 'grid';
+          gridView.innerHTML = list.map(function (x) {
+            var fm = x.free ? '<span class="pill p-sage" style="margin-left:4px;">免费/开源</span>' : '';
+            return '<article class="rc-card">' +
+              '<div class="card-meta">' +
+                '<div><span class="pill ' + x.p + '">' + x.b + '</span>' + fm + '</div>' +
+                '<span class="item-no">' + x.no + '</span>' +
+              '</div>' +
+              '<h3>' + x.n + '</h3>' +
+              '<p>' + x.d + '</p>' +
+              '<div class="card-btns">' +
+                '<a class="cb-go" href="' + x.u + '" target="_blank" rel="noopener">🌐 官网直达 ↗</a>' +
+                '<a class="cb-in" href="' + x.g + '">📖 配套专栏</a>' +
+              '</div>' +
+            '</article>';
+          }).join('');
+        } else {
+          gridView.style.display = 'none';
+          tableView.style.display = 'block';
+          tableBody.innerHTML = list.map(function (x) {
+            var fm = x.free ? ' · 免费/开源' : '';
+            return '<tr>' +
+              '<td style="font-family:Georgia,monospace; color:var(--ink-dim); white-space:nowrap;">' + x.no + '</td>' +
+              '<td style="white-space:nowrap;">' + (catLabels[x.cat] || x.cat) + '</td>' +
+              '<td><strong style="color:var(--ink);">' + x.n + '</strong></td>' +
+              '<td style="white-space:nowrap;"><span class="pill ' + x.p + '">' + x.b + fm + '</span></td>' +
+              '<td>' + x.d + '</td>' +
+              '<td style="white-space:nowrap;">' +
+                '<a href="' + x.u + '" target="_blank" rel="noopener" style="font-weight:700; color:var(--rose); margin-right:8px;">官网 ↗</a>' +
+                '<a href="' + x.g + '" style="font-size:12px;">专栏</a>' +
+              '</td>' +
+            '</tr>';
+          }).join('');
+        }
+      }
+
+      gSearch.addEventListener('input', function () { st.q = gSearch.value; render(); });
+      gFree.addEventListener('change', function () { st.freeOnly = gFree.checked; render(); });
+      catStrip.addEventListener('click', function (e) {
+        var b = e.target.closest('.c-pill');
+        if (!b) return;
+        st.cat = b.getAttribute('data-cat');
+        syncTabs();
+        render();
+      });
+      btnGrid.addEventListener('click', function () { st.view = 'grid'; btnGrid.classList.add('active'); btnTable.classList.remove('active'); render(); });
+      btnTable.addEventListener('click', function () { st.view = 'table'; btnTable.classList.add('active'); btnGrid.classList.remove('active'); render(); });
+      document.getElementById('resetBtn').addEventListener('click', function () {
+        st.cat = 'all'; st.q = ''; st.freeOnly = false;
+        gSearch.value = ''; gFree.checked = false;
+        syncTabs();
+        render();
+      });
+
+      syncTabs();
+      render();
+    })();
+  </script>
+</body>
+</html>

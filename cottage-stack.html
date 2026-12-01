@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>木屋工坊 · ComfyUI 开源算力与 GitHub Pages 免费建站 — 迷迭香庄园</title>
+  <meta name="description" content="独立创作者的开源省钱手账：ComfyUI + FLUX.1 + Wan2.1 开源视觉管线、Ollama 本地大模型、AutoDL/RunPod GPU 租卡对比及 GitHub Pages 永久免费部署教程。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700;900&family=Noto+Serif+SC:wght@700;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="rc-ribbon">
+    <div class="rc-ribbon-inner">
+      <span>🪵 CHAPTER 05 · 木屋工坊 · 开源视觉栈、GPU 算力云与零成本静态建站</span>
+      <span>COMFYUI / OLLAMA / N8N / AUTODL / GITHUB PAGES / CLOUDFLARE</span>
+    </div>
+  </div>
+
+  <header class="rc-nav">
+    <div class="rc-nav-inner">
+      <a class="rc-brand" href="index.html">
+        <svg width="34" height="34" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="22" fill="#EAF1EA" stroke="#374F3A" stroke-width="2"/>
+          <path d="M24 37V12" stroke="#374F3A" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M24 29C17 28 14 23 14 19C18 19 22 22 24 29Z" fill="#4F6D52"/>
+          <path d="M24 25C31 24 34 19 34 15C30 15 26 18 24 25Z" fill="#6E8E6E"/>
+          <circle cx="24" cy="11" r="2.2" fill="#B85D4E"/>
+        </svg>
+        <div class="rc-brand-text">
+          <strong>迷迭香庄园</strong>
+          <small>ROSEMARY COTTAGE</small>
+        </div>
+      </a>
+      <nav class="rc-menu" aria-label="庄园主导航">
+        <a href="index.html">庄园首页</a>
+        <a href="pastoral-prompts.html">田园画室</a>
+        <a href="cinema-meadow.html">牧场放映</a>
+        <a href="folk-studio.html">谷仓声乐</a>
+        <a href="herbarium-wiki.html">草本博物</a>
+        <a href="cottage-stack.html" class="active">木屋工坊</a>
+        <a href="https://chengrenbaike.neocities.org/" target="_blank" rel="noopener">AI星球</a>
+        <a href="garden-300.html" class="nav-300">300 工具温室 ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="rc-wrap">
+
+    <section class="page-banner">
+      <div>
+        <div class="crumb">ROSEMARY COTTAGE / CHAPTER 05 · OPEN-SOURCE &amp; STATIC PUBLISHING</div>
+        <h1>🪵 木屋工坊 · 开源算力与 GitHub Pages 零成本建站</h1>
+        <p>像在乡间木屋里亲手打造趁手木工器具一样，掌握开源模型与纯静态部署后，你无需每月交上千元 SaaS 订阅费，就能长期维护一套高颜值、零服务器成本的个人数字庄园。</p>
+      </div>
+      <div class="btn-row">
+        <a href="garden-300.html?cat=dev" class="rc-btn btn-sage">20 款编程建站 →</a>
+        <a href="garden-300.html?cat=cloud" class="rc-btn btn-linen">20 款 GPU 算力云</a>
+      </div>
+    </section>
+
+    <section class="grid-4">
+      <article class="rc-card">
+        <div class="card-meta"><span class="pill p-sage">开源视觉</span><span class="item-no">STACK 01</span></div>
+        <h3>ComfyUI + FLUX + Wan2.1</h3>
+        <p>本地或云端按小时跑开源生图、IC-Light 物理重打光与 Wan2.1 开源视频，彻底告别抽卡焦虑。</p>
+        <div class="card-btns"><a class="cb-go" href="https://www.comfy.org" target="_blank" rel="noopener">ComfyUI ↗</a><a class="cb-in" href="https://civitai.com" target="_blank" rel="noopener">Civitai ↗</a></div>
+      </article>
+      <article class="rc-card">
+        <div class="card-meta"><span class="pill p-sky">离线大脑</span><span class="item-no">STACK 02</span></div>
+        <h3>Ollama + LM Studio</h3>
+        <p>一键在个人电脑离线运行 DeepSeek-R1 与 Qwen，长文润色与代码编写零 API 费用。</p>
+        <div class="card-btns"><a class="cb-go" href="https://ollama.com" target="_blank" rel="noopener">Ollama ↗</a><a class="cb-in" href="https://lmstudio.ai" target="_blank" rel="noopener">LM Studio ↗</a></div>
+      </article>
+      <article class="rc-card">
+        <div class="card-meta"><span class="pill p-lav">自动灌溉</span><span class="item-no">STACK 03</span></div>
+        <h3>n8n + Firecrawl + Raindrop</h3>
+        <p>自动抓取每日新工具、转成 Markdown 摘要并归档至 Raindrop.io 与个人笔记库。</p>
+        <div class="card-btns"><a class="cb-go" href="https://n8n.io" target="_blank" rel="noopener">n8n ↗</a><a class="cb-in" href="https://raindrop.io" target="_blank" rel="noopener">Raindrop ↗</a></div>
+      </article>
+      <article class="rc-card">
+        <div class="card-meta"><span class="pill p-hon">合作极客站</span><span class="item-no">PARTNER</span></div>
+        <h3>AI星球（AI创作星球）</h3>
+        <p>深入研究 ComfyUI 工业级锁脸、AI 漫剧分镜与短剧出海变现的实战合作站。</p>
+        <div class="card-btns"><a class="cb-go" href="https://chengrenbaike.neocities.org/" target="_blank" rel="noopener">访问 AI星球 ↗</a></div>
+      </article>
+    </section>
+
+    <div class="sec-head">
+      <h2>☁️ 弹性 GPU 与零元托管平台速查表</h2>
+      <span class="en">PAY-AS-YOU-GO &amp; FREE HOSTING</span>
+    </div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>平台</th><th>定位</th><th>费用</th><th>推荐用法</th><th>入口</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>GitHub Pages</strong></td><td>开源静态网站托管</td><td><span class="pill p-sage">公开仓库永久免费</span></td><td>上传本套含 <code>.nojekyll</code> 的纯静态文件，根域名与仓库子路径均完美支持。</td><td><a href="https://pages.github.com" target="_blank" rel="noopener"><strong>官网 ↗</strong></a></td></tr>
+          <tr><td><strong>Cloudflare Pages / Workers</strong></td><td>全球边缘静态与函数</td><td><span class="pill p-sage">无限带宽 / 10万次免费</span></td><td>免备案、全球 300+ 节点加速，拖拽 ZIP 或粘贴 Worker JS 秒上线。</td><td><a href="https://pages.cloudflare.com" target="_blank" rel="noopener">Pages ↗</a> · <a href="https://workers.cloudflare.com" target="_blank" rel="noopener">Workers ↗</a></td></tr>
+          <tr><td><strong>AutoDL / RunPod</strong></td><td>弹性按需 GPU 算力</td><td><span class="pill p-hon">RTX 4090 约 ¥2/时</span></td><td>无需花万元买显卡，开机直接用社区 ComfyUI + Wan2.1 镜像，用完即关。</td><td><a href="https://www.autodl.com" target="_blank" rel="noopener">AutoDL ↗</a> · <a href="https://www.runpod.io" target="_blank" rel="noopener">RunPod ↗</a></td></tr>
+          <tr><td><strong>硅基流动 / OpenRouter</strong></td><td>多模型聚合 API</td><td><span class="pill p-sky">按 Token 极低价/免费额度</span></td><td>一个 Key 调用 DeepSeek、Qwen、Claude、FLUX 等数百款模型，接 n8n 极稳。</td><td><a href="https://siliconflow.cn" target="_blank" rel="noopener">硅基流动 ↗</a> · <a href="https://openrouter.ai" target="_blank" rel="noopener">OpenRouter ↗</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <article class="journal sage-top">
+      <h2>🏡 GitHub Pages 一分钟部署迷迭香庄园步骤</h2>
+      <ol>
+        <li>在 <a href="https://github.com" target="_blank" rel="noopener">GitHub ↗</a> 新建一个公开仓库（例如 <code>rosemary-cottage</code>）。</li>
+        <li>将本文件夹内所有文件（确保包含 <code>.nojekyll</code> 与 <code>assets/meadow-hero.jpg</code>）上传提交到 <code>main</code> 分支根目录。</li>
+        <li>打开仓库 <code>Settings → Pages</code> → Source 选择 <code>Deploy from a branch</code> → Branch 选 <code>main</code> / <code>/ (root)</code> → 点击 <strong>Save</strong>，等待 30~60 秒即可访问全球高速站点！</li>
+      </ol>
+    </article>
+
+  </main>
+
+  <footer class="rc-footer">
+    <div class="f-grid">
+      <div><h4>🌿 迷迭香庄园</h4><p style="font-size:13px;">欧美田园风 300 款实测 AI 工具大温室与慢创作年鉴。</p></div>
+      <div><h4>庄园专栏</h4><ul><li><a href="index.html">庄园首页</a></li><li><a href="pastoral-prompts.html">田园画室</a></li><li><a href="cinema-meadow.html">牧场放映</a></li><li><a href="folk-studio.html">谷仓声乐</a></li><li><a href="herbarium-wiki.html">草本博物</a></li></ul></div>
+      <div><h4>工具温室</h4><ul><li><a href="garden-300.html">300 工具总表</a></li><li><a href="garden-300.html?cat=dev">编程建站 (20)</a></li><li><a href="garden-300.html?cat=cloud">GPU 算力云 (20)</a></li></ul></div>
+      <div><h4>合作生态</h4><ul><li><a href="https://chengrenbaike.neocities.org/" target="_blank" rel="noopener">🪐 AI星球 ↗</a></li><li><a href="https://chengrenbaike.com" target="_blank" rel="noopener">📚 成人百科 ↗</a></li></ul></div>
+    </div>
+    <div class="f-btm"><span>© 2026 迷迭香庄园 ROSEMARY COTTAGE · CHAPTER 05</span><span><a href="herbarium-wiki.html" style="color:#f6dcb0;">← 上一篇：草本博物志</a> · <a href="garden-300.html" style="color:#f6dcb0;">进入 300 工具大温室 →</a></span></div>
+  </footer>
+
+</body>
+</html>
